@@ -1,0 +1,7 @@
+{
+  "name": "PRAK - Khmer DeFi Wallet",
+  "description": "A simple, secure, and user-friendly DeFi wallet designed for Cambodia. Features Khmer language support, whitelisted tokens, and Privy integration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
